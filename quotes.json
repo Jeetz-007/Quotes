@@ -1,0 +1,82 @@
+[
+  {
+    "q": "Talk is cheap. Show me the code.",
+    "a": "Linus Torvalds"
+  },
+  {
+    "q": "Programs must be written for people to read, and only incidentally for machines to execute.",
+    "a": "Harold Abelson"
+  },
+  {
+    "q": "Any fool can write code that a computer can understand. Good programmers write code that humans can understand.",
+    "a": "Martin Fowler"
+  },
+  {
+    "q": "First, solve the problem. Then, write the code.",
+    "a": "John Johnson"
+  },
+  {
+    "q": "Experience is the name everyone gives to their mistakes.",
+    "a": "Oscar Wilde"
+  },
+  {
+    "q": "In order to be irreplaceable, one must always be different.",
+    "a": "Coco Chanel"
+  },
+  {
+    "q": "Java is to JavaScript what car is to Carpet.",
+    "a": "Chris Heilmann"
+  },
+  {
+    "q": "Knowledge is power.",
+    "a": "Francis Bacon"
+  },
+  {
+    "q": "Sometimes it pays to stay in bed on Monday, rather than spending the rest of the week debugging Monday’s code.",
+    "a": "Dan Salomon"
+  },
+  {
+    "q": "Perfection is achieved not when there is nothing more to add, but when there is nothing left to take away.",
+    "a": "Antoine de Saint-Exupéry"
+  },
+  {
+    "q": "Code is like humor. When you have to explain it, it’s bad.",
+    "a": "Cory House"
+  },
+  {
+    "q": "Before software can be reusable it first has to be usable.",
+    "a": "Ralph Johnson"
+  },
+  {
+    "q": "Make it work, make it right, make it fast.",
+    "a": "Kent Beck"
+  },
+  {
+    "q": "Simplicity is the soul of efficiency.",
+    "a": "Austin Freeman"
+  },
+  {
+    "q": "Deleted code is debugged code.",
+    "a": "Jeff Sickel"
+  },
+  {
+    "q": "The best way to get a project done faster is to start sooner.",
+    "a": "Jim Highsmith"
+  },
+  {
+    "q": "Testing leads to failure, and failure leads to understanding.",
+    "a": "Burt Rutan"
+  },
+  {
+    "q": "Walking on water and developing software from a specification are easy if both are frozen.",
+    "a": "Edward V Berard"
+  },
+  {
+    "q": "It’s not a bug – it’s an undocumented feature.",
+    "a": "Anonymous"
+  },
+  {
+    "q": "Programming isn’t about what you know; it’s about what you can figure out.",
+    "a": "Chris Pine"
+  }
+]
