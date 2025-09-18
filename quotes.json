@@ -16,28 +16,20 @@
     "a": "John Johnson"
   },
   {
-    "q": "Experience is the name everyone gives to their mistakes.",
-    "a": "Oscar Wilde"
-  },
-  {
-    "q": "In order to be irreplaceable, one must always be different.",
-    "a": "Coco Chanel"
-  },
-  {
     "q": "Java is to JavaScript what car is to Carpet.",
     "a": "Chris Heilmann"
   },
   {
-    "q": "Knowledge is power.",
-    "a": "Francis Bacon"
+    "q": "Switching to a new programming language is like going on a date. It’s fun, exciting and you get to show off a little.",
+    "a": "Jeetz"
+  },
+  {
+    "q": "Can't decide bewtween MERN Stack or MEAN Stack? Use MEVN Stack instead.",
+    "a": "Jeetz"
   },
   {
     "q": "Sometimes it pays to stay in bed on Monday, rather than spending the rest of the week debugging Monday’s code.",
     "a": "Dan Salomon"
-  },
-  {
-    "q": "Perfection is achieved not when there is nothing more to add, but when there is nothing left to take away.",
-    "a": "Antoine de Saint-Exupéry"
   },
   {
     "q": "Code is like humor. When you have to explain it, it’s bad.",
@@ -48,24 +40,8 @@
     "a": "Ralph Johnson"
   },
   {
-    "q": "Make it work, make it right, make it fast.",
-    "a": "Kent Beck"
-  },
-  {
-    "q": "Simplicity is the soul of efficiency.",
-    "a": "Austin Freeman"
-  },
-  {
     "q": "Deleted code is debugged code.",
     "a": "Jeff Sickel"
-  },
-  {
-    "q": "The best way to get a project done faster is to start sooner.",
-    "a": "Jim Highsmith"
-  },
-  {
-    "q": "Testing leads to failure, and failure leads to understanding.",
-    "a": "Burt Rutan"
   },
   {
     "q": "Walking on water and developing software from a specification are easy if both are frozen.",
@@ -75,8 +51,69 @@
     "q": "It’s not a bug – it’s an undocumented feature.",
     "a": "Anonymous"
   },
+  
   {
-    "q": "Programming isn’t about what you know; it’s about what you can figure out.",
+        "q": "In programming, the hard part isn’t solving problems, but deciding what problems to solve.",
+        "a": "Paul Graham"
+},
+    
+  {
+    "q": "The most disastrous thing you can ever learn is your first programming language.",
+    "a": "Alan Kay"
+  },
+  {
+    "q": "Good programmers use their brains, but good guidelines save us having to think out every case.",
+    "a": "Francis Glassborow"
+  },
+  {
+    "q": "Debugging is like being the detective in a crime movie where you are also the murderer.",
+    "a": "Filipe Fortes"
+  },
+  {
+    "q": "First, solve the problem. Then, write the code.",
+    "a": "John Johnson"
+  },
+  {
+    "q": "Code is like humor. When you have to explain it, it’s bad.",
+    "a": "Cory House"
+  },
+  {
+    "q": "Talk is cheap. Show me the code.",
+    "a": "Linus Torvalds"
+  },
+  {
+    "q": "Programming isn't about what you know; it's about what you can figure out.",
     "a": "Chris Pine"
-  }
+  },
+  { "q": "Any fool can write code that a computer can understand. Good programmers write code that humans can understand.", "a": "Martin Fowler" },
+
+  { "q": "The best error message is the one that never shows up.", "a": "Thomas Fuchs" },
+
+  { "q": "Debugging is like being the detective in a crime movie where you are also the murderer.", "a": "Filipe Fortes" },
+
+  { "q": "Programming is the art of telling another human what one wants the computer to do.", "a": "Donald Knuth" },
+
+  { "q": "Simplicity is the soul of efficiency.", "a": "Austin Freeman" },
+
+  { "q": "Deleted code is debugged code.", "a": "Jeff Sickel" },
+
+  { "q": "The most disastrous thing you can ever learn is your first programming language.", "a": "Alan Kay" },
+
+  { "q": "Sometimes it pays to stay in bed on Monday, rather than spending the rest of the week debugging Monday’s code.", "a": "Dan Salomon" },
+
+  { "q": "Software is like entropy: it is difficult to grasp, weighs nothing, and obeys the Second Law of Thermodynamics; i.e., it always increases.", "a": "Norman Augustine" },
+
+  { "q": "Programs must be written for people to read, and only incidentally for machines to execute.", "a": "Harold Abelson" },
+
+  { "q": "One man’s crappy software is another man’s full-time job.", "a": "Jessica Gaston" },
+
+  { "q": "Experience is the name everyone gives to their mistakes.", "a": "Oscar Wilde" },
+
+  { "q": "Good programmers use their brains, but good guidelines save us having to think out every case.", "a": "Francis Glassborow" },
+
+  { "q": "If debugging is the process of removing software bugs, then programming must be the process of putting them in.", "a": "Edsger Dijkstra" },
+
+  { "q": "Before software can be reusable it first has to be usable.", "a": "Ralph Johnson" },
+
+  { "q": "In programming, the hard part isn’t solving problems, but deciding what problems to solve.", "a": "Paul Graham" }
 ]
